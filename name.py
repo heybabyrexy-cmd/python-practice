@@ -1,6 +1,8 @@
-name = "ada lovelace"
-print(name.title())
+first_name = "ada"
+last_name  = "lovelace"
+full_name = first_name+" "+last_name
+message = ("Hello, " +full_name.title()+ "!")
+print(message)
 
-name1 = "Siya"
-print(name1.upper())
-print(name1.lower())
+print("python")
+print("\tpython")
